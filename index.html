@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveNow - Car Rental Service</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <h1>🚗 DriveNow</h1>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="login.html" class="btn-login">Login</a></li>
+            <li><a href="register.html" class="btn-login">Sign Up</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Find Your Perfect Ride</h2>
+        <p>
+          Experience the freedom of the open road with our premium car rental
+          service
+        </p>
+        <a href="#cars" class="btn-primary">Browse Cars</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About DriveNow</h2>
+        <p>
+          Welcome to DriveNow, your trusted car rental partner. We offer a wide
+          selection of quality vehicles at competitive prices. Whether you need
+          a car for business, leisure, or a special occasion, we've got you
+          covered. Our fleet is regularly maintained and serviced to ensure your
+          safety and comfort on every journey.
+        </p>
+        <div class="features">
+          <div class="feature-card">
+            <div class="feature-icon">✓</div>
+            <h3>Quality Vehicles</h3>
+            <p>Well-maintained fleet of modern cars</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Best Prices</h3>
+            <p>Competitive rates with no hidden fees</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Safe & Secure</h3>
+            <p>Fully insured vehicles for your peace of mind</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⏰</div>
+            <h3>24/7 Support</h3>
+            <p>Round-the-clock customer assistance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cars" class="cars-section">
+      <div class="container">
+        <h2>Available Cars</h2>
+        <p class="section-subtitle">
+          Choose from our wide selection of vehicles
+        </p>
+
+        <div class="cars-grid">
+          <div class="car-card">
+            <div class="car-image">
+              <img
+                src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=500&h=300&fit=crop"
+                alt="Toyota Camry"
+              />
+              <span class="availability available">Available</span>
+            </div>
+            <div class="car-details">
+              <h3>Toyota Camry</h3>
+              <p class="car-model">Model: 2024</p>
+              <div class="car-footer">
+                <p class="car-price">$45<span>/day</span></p>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="car-card">
+            <div class="car-image">
+              <img
+                src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=500&h=300&fit=crop"
+                alt="BMW 5 Series"
+              />
+              <span class="availability available">Available</span>
+            </div>
+            <div class="car-details">
+              <h3>BMW 5 Series</h3>
+              <p class="car-model">Model: 2024</p>
+              <div class="car-footer">
+                <p class="car-price">$85<span>/day</span></p>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="car-card">
+            <div class="car-image">
+              <img
+                src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=500&h=300&fit=crop"
+                alt="Honda Accord"
+              />
+              <span class="availability unavailable">Rented</span>
+            </div>
+            <div class="car-details">
+              <h3>Honda Accord</h3>
+              <p class="car-model">Model: 2023</p>
+              <div class="car-footer">
+                <p class="car-price">$40<span>/day</span></p>
+                <button class="btn-book" disabled>Unavailable</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="car-card">
+            <div class="car-image">
+              <img
+                src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6b9?w=500&h=300&fit=crop"
+                alt="Mercedes-Benz C-Class"
+              />
+              <span class="availability available">Available</span>
+            </div>
+            <div class="car-details">
+              <h3>Mercedes-Benz C-Class</h3>
+              <p class="car-model">Model: 2024</p>
+              <div class="car-footer">
+                <p class="car-price">$95<span>/day</span></p>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="car-card">
+            <div class="car-image">
+              <img
+                src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500&h=300&fit=crop"
+                alt="Audi A4"
+              />
+              <span class="availability available">Available</span>
+            </div>
+            <div class="car-details">
+              <h3>Audi A4</h3>
+              <p class="car-model">Model: 2024</p>
+              <div class="car-footer">
+                <p class="car-price">$80<span>/day</span></p>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="car-card">
+            <div class="car-image">
+              <img
+                src="https://images.unsplash.com/photo-1619405399517-d7fce0f13302?w=500&h=300&fit=crop"
+                alt="Tesla Model 3"
+              />
+              <span class="availability available">Available</span>
+            </div>
+            <div class="car-details">
+              <h3>Tesla Model 3</h3>
+              <p class="car-model">Model: 2024</p>
+              <div class="car-footer">
+                <p class="car-price">$100<span>/day</span></p>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>Have questions? Get in touch with our team!</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <h4>📞 Phone</h4>
+            <p>+1 (555) 123-4567</p>
+          </div>
+          <div class="contact-item">
+            <h4>📧 Email</h4>
+            <p>info@drivenow.com</p>
+          </div>
+          <div class="contact-item">
+            <h4>📍 Location</h4>
+            <p>123 Main Street, City, State 12345</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2024 DriveNow Car Rental. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
